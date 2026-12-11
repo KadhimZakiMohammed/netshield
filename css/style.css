@@ -1,0 +1,91 @@
+/* Common appearance. Experiment with the colors and spacing yourself. */
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background: #f2f6f8;
+    color: #14283b;
+}
+a { color: #075b72; }
+.site-header {
+    background: #10283c;
+    color: white;
+    padding: 18px 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+.site-header a { color: white; text-decoration: none; }
+.brand { font-size: 1.4rem; font-weight: bold; }
+nav { display: flex; flex-wrap: wrap; gap: 18px; }
+nav a[aria-current="page"] { border-bottom: 2px solid #73e1e5; }
+.hero {
+    background: #153b53;
+    color: white;
+    padding: 60px 6%;
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+.hero > div { flex: 1; min-width: 0; }
+h1 { font-size: 2rem; line-height: 1.2; }
+.eyebrow { color: #a9f2ee; font-weight: bold; }
+img { max-width: 100%; height: auto; }
+.hero img { width: 40%; }
+.button {
+    display: inline-block;
+    padding: 12px 18px;
+    background: #a9f2ee;
+    color: #10283c;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+.section { max-width: 1100px; margin: auto; padding: 35px 6%; }
+.cards { display: flex; flex-wrap: wrap; gap: 16px; }
+.service {
+    flex: 1 1 230px;
+    min-width: 0;
+    padding: 20px;
+    border: 1px solid #c5d7df;
+    background: white;
+    border-radius: 8px;
+}
+footer { background: #10283c; color: white; padding: 24px 6%; }
+footer a { color: #a9f2ee; }
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible {
+    outline: 3px solid #cc8700;
+    outline-offset: 3px;
+}
+/* TODO: Add your own contact form styles and test keyboard navigation. */
+@media (max-width: 640px) {
+    .hero { flex-direction: column; align-items: flex-start; padding: 32px 6%; }
+    .hero img { width: 100%; max-width: 400px; }
+    .site-header { flex-direction: column; align-items: flex-start; }
+    h1 { font-size: 1.75rem; }
+}
+
+form {
+    max-width: 500px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input, textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+form button {
+    background-color: #123b56;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
